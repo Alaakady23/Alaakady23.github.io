@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>إحصائيات</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+.st-wrap{max-width:520px;margin:0 auto;padding:44px 18px}
+.st-wrap h1{font-size:22px;margin:16px 0 6px;color:var(--navy)}
+.st-wrap p{color:var(--muted);font-size:14px;margin:0 0 16px}
+.st-row{display:flex;gap:10px;margin-top:8px}
+.st-row input{flex:1;font:inherit;padding:11px 14px;border:1px solid #d8e2ee;border-radius:10px;direction:ltr;text-align:center}
+.st-row button{font:inherit;font-weight:700;background:var(--navy);color:#fff;border:0;border-radius:10px;padding:11px 20px;cursor:pointer}
+.st-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow);margin-top:18px}
+.st-big{font-size:42px;font-weight:800;color:var(--navy);direction:ltr;text-align:center;line-height:1.2}
+.st-lbl{text-align:center;color:var(--muted);font-size:13px;margin-top:6px}
+.st-err{color:#b3261e;font-size:13px;margin-top:10px}
+[hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div class="st-wrap">
+  <img src="logo.svg" width="46" height="46" alt="">
+  <h1>إحصائيات الموقع</h1>
+  <p>صفحة خاصة — اكتب الكود عشان تشوف الأرقام.</p>
+  <div id="gate">
+    <div class="st-row">
+      <input id="pw" type="password" autocomplete="off" placeholder="الكود" aria-label="الكود">
+      <button id="go" type="button">دخول</button>
+    </div>
+    <div class="st-err" id="err" hidden>الكود غلط.</div>
+  </div>
+  <div id="data" hidden>
+    <div class="st-card">
+      <div class="st-big" id="vnum">—</div>
+      <div class="st-lbl">زائر للموقع (زيارة واحدة لكل جلسة متصفح)</div>
+    </div>
+    <div class="st-card">
+      <div class="st-lbl" id="asof" style="margin:0"></div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var HASH = "bada8a78077e41332f6fdd6192a55c3569b3292c5f3262cb98a7220d118304b0";
+  var box = document.getElementById('data');
+  var gate = document.getElementById('gate');
+  var err = document.getElementById('err');
+  var num = document.getElementById('vnum');
+  var asof = document.getElementById('asof');
+
+  async function sha(s){
+    var b = new TextEncoder().encode(s);
+    var h = await crypto.subtle.digest('SHA-256', b);
+    return Array.from(new Uint8Array(h)).map(function(x){return x.toString(16).padStart(2,'0');}).join('');
+  }
+
+  function load(){
+    gate.hidden = true;
+    box.hidden = false;
+    fetch('https://abacus.jasoncameron.dev/get/alaakady23.github.io/site-visits', {cache:'no-store'})
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if(d && typeof d.value === 'number'){
+          num.textContent = d.value.toLocaleString('en-US');
+          asof.textContent = 'آخر تحديث: ' + new Date().toLocaleString('ar-EG');
+        } else {
+          num.textContent = '—';
+          asof.textContent = 'الخدمة مش راجعة رقم دلوقتي. جرّب تحديث الصفحة.';
+        }
+      })
+      .catch(function(){
+        num.textContent = '—';
+        asof.textContent = 'مقدرتش أوصل لخدمة العدّاد. جرّب تحديث الصفحة.';
+      });
+  }
+
+  document.getElementById('go').addEventListener('click', async function(){
+    var val = document.getElementById('pw').value.trim();
+    if(!val){ err.hidden = false; return; }
+    var h = '';
+    try { h = await sha(val); } catch(e) { err.hidden = false; return; }
+    if(h === HASH){ err.hidden = true; load(); }
+    else { err.hidden = false; }
+  });
+  document.getElementById('pw').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ document.getElementById('go').click(); }
+  });
+})();
+</script>
+</body>
+</html>
