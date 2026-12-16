@@ -158,3 +158,13 @@ footer{padding:26px 0 34px;color:var(--muted);font-size:13px}
 .cp-btn{font:inherit;font-size:11.5px;cursor:pointer;background:#eef3f9;color:var(--navy);
   border:1px solid #d8e2ee;padding:2px 9px;border-radius:999px;line-height:1.6}
 .cp-btn.ok{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media(max-width:560px){
+  .actions{gap:10px}
+  .actions .btn{flex:1 1 140px;padding:13px 10px;font-size:15px}
+}
+@media(min-width:820px){
+  .top nav{display:flex}
+  .hero h1{font-size:38px}
+  .phero h1{font-size:32px}
+  .hero{padding:58px 0 64px}
+}
