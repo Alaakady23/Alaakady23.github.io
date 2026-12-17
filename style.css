@@ -131,8 +131,9 @@ button{font-family:inherit}
   .hero-cta{margin-top:20px}
   .hero-sub{order:3}
   .hero-cta{order:4;justify-content:center}
-  .hero-visual{order:5;margin-top:10px}
-  .hero-nums{order:6;margin-top:26px}
+  .hero-more{order:5;margin-top:16px}
+  .hero-visual{order:6;margin-top:10px}
+  .hero-nums{order:7;margin-top:26px}
   .scene{max-width:368px}
   .scene-brand{padding-bottom:18%}
   .scene-chip{display:none}
@@ -152,6 +153,13 @@ button{font-family:inherit}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(95,211,154,.5)}70%{box-shadow:0 0 0 9px rgba(95,211,154,0)}
   100%{box-shadow:0 0 0 0 rgba(95,211,154,0)}}
 .hero h1{font-size:clamp(36px,9.8vw,58px);line-height:1.14;letter-spacing:-.02em;margin-top:18px}
+.hero h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-more{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;justify-content:center;
+  align-items:center;font-size:12.5px;color:var(--muted);line-height:1.5}
+.hero-more span{font-weight:700;color:#cfdcd5;margin-inline-end:2px}
+.hero-more a{display:inline-flex;align-items:center;min-height:36px;padding:6px 11px;
+  border-radius:999px;background:rgba(255,255,255,.045);border:1px solid var(--line);
+  color:var(--gold-2);font-weight:700;text-decoration:none}
 .hero h1 .rot{display:block;position:relative;height:1.16em;margin-top:2px}
 .rot span{position:absolute;inset-inline:0;top:0;text-align:center;opacity:0;
   background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;
@@ -237,6 +245,16 @@ button{font-family:inherit}
 .tag-ready,.tag-order{font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap}
 .tag-ready{background:rgba(56,190,120,.14);border:1px solid rgba(56,190,120,.32);color:#8fe0b3}
 .tag-order{background:rgba(240,200,126,.12);border:1px solid rgba(240,200,126,.3);color:var(--gold-2)}
+.tag-main{font-size:10.5px;font-weight:800;padding:4px 9px;border-radius:999px;white-space:nowrap;
+  background:var(--grad);color:#0d1f17}
+.card-main{border-color:rgba(240,200,126,.48);background:rgba(240,200,126,.055);
+  box-shadow:0 22px 60px rgba(217,164,74,.13)}
+.card{scroll-margin-top:84px}
+.plat-note{margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.04);
+  border:1px solid var(--line);color:var(--muted);font-size:13.5px;line-height:1.85}
+.plat-note b{color:#e8f1ec}
+.sheet-note{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);
+  border:1px solid var(--line);color:var(--muted);font-size:12.8px;line-height:1.8}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);
   white-space:nowrap;border:0}
 .card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;flex-wrap:wrap}
@@ -403,6 +421,7 @@ button{font-family:inherit}
   .rot span{text-align:start}
   .hero-sub{margin-inline:0}
   .hero-cta{justify-content:flex-start}
+  .hero-more{justify-content:flex-start}
   .hero-badge{font-size:13px}
   .hero-visual{justify-self:end;max-width:430px;margin-top:0}
   .grid{grid-template-columns:repeat(3,1fr)}
@@ -440,8 +459,9 @@ button{font-family:inherit}
   .hero h1{order:2;margin-top:18px;font-size:clamp(31px,8.6vw,44px);line-height:1.12}
   .hero-sub{order:3;font-size:14.6px;line-height:1.72;margin-top:14px}
   .hero-cta{order:4;justify-content:center;margin-top:20px}
-  .hero-visual{order:5;margin-top:8px}
-  .hero-nums{order:6;margin-top:24px}
+  .hero-more{order:5;margin-top:16px}
+  .hero-visual{order:6;margin-top:8px}
+  .hero-nums{order:7;margin-top:24px}
 }
 
 /* tablet: keep the single column readable from 640px up to 1023px */
