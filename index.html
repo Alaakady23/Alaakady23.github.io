@@ -20,7 +20,7 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="logo-mark-160.png">
 <link rel="preload" href="fonts/cairo-800-ar.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <script>document.documentElement.className+=' js';</script>
 </head>
 <body>
@@ -104,10 +104,43 @@
     </div>
   </section>
 
-  <section class="sec" id="programs">
+  <section class="sec" id="start">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="kicker"><i>01</i> ما نقدمه</span>
+        <span class="kicker"><i>01</i> ابدأ من هنا</span>
+        <h2>بتفكر في <em>إيه النهارده؟</em></h2>
+        <p>اختار نشاطك، ونقولك البرنامج المناسب له وبيغطي إيه، وتقدر تكلّمنا على واتساب على طول.</p>
+      </div>
+      <div class="builder reveal">
+                <div class="builder-tabs" role="tablist" aria-label="نوع النشاط">
+        <button role="tab" aria-selected="true" data-key="mob"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5.5h4"/><path d="M12 18.5h.01"/></svg>موبايلات وصيانة</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-key="baq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.5 12h11"/><path d="M7.5 11h11l2-6H6"/></svg>بقالة وسوبر ماركت</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-key="hal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v3a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/><path d="M9 3v3h6V3"/><path d="M9 13h6"/></svg>محل ألبان</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-key="zra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c8 1 14-4 15-13-8-1-14 3-15 8"/><path d="M4 20c2-5 5-8 9-10"/></svg>مستلزمات زراعية</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-key="cus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18 16l.9 2.1 2.1.9-2.1.9L18 22l-.9-2.1-2.1-.9 2.1-.9z"/></svg>نظام مخصّص</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-key="show"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>أشوف البرامج الأول</button>
+        </div>
+        <div class="builder-panel" role="tabpanel" aria-live="polite">
+          <h3 class="bp-title">القاضي لإدارة محل الموبيلات</h3>
+          <p class="bp-desc">سجل واحد لكل جهاز يدخل المحل: العطل، القطع، التكلفة، وحالة الإصلاح، مع الكاشير والمخزون والحسابات في نفس البرنامج.</p>
+          <ul class="bp-features"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>استلام جهاز وفتح أمر صيانة</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>مخزون قطع غيار</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>كاشير وفواتير</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>حسابات وتقفيل يوم</li></ul>
+          <div class="bp-meta">
+            <div><span>بيشتغل على</span><b class="bp-plat">ويندوز · أندرويد · آيفون</b></div>
+            <div><span>قبل ما تقرر</span><b>نسخة تجريبية قبل أي التزام</b></div>
+          </div>
+          <div class="bp-actions">
+            <a class="btn btn-gold" id="bpCta" href="https://wa.me/201062885373?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%86%D8%B3%D8%AE%D8%A9%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A%20%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D9%88%D8%A8%D9%8A%D9%84%D8%A7%D8%AA" target="_blank" rel="noopener">اطلب نسخة على واتساب</a>
+            <a class="btn btn-ghost btn-sm" id="bpAlt" href="#programs">شوف باقي البرامج</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="programs">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker"><i>02</i> ما نقدمه</span>
         <h2>البرامج <em>والأنظمة</em></h2>
         <p>أربعة برامج جاهزة لأنشطة محددة، ونظام مخصّص لأي نشاط آخر. كل برنامج مبني على طريقة عمل نشاطه، وكل بند فيه موجود في البرنامج فعليًا.</p>
       </div>
@@ -197,17 +230,6 @@
           <a class="btn btn-gold btn-sm" href="https://wa.me/201062885373?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D9%86%D8%B4%D8%A7%D8%B7%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%85%D8%AE%D8%B5%D9%88%D8%B5%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%D9%85"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M8.8 9.3c.2 2.9 2.1 4.9 5.2 5.4"/></svg> اطلب نسخة</a>
         </div>
       </article></div>
-    </div>
-  </section>
-
-  <section class="sec sec-alt" id="start">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker"><i>02</i> ابدأ من هنا</span>
-        <h2>ماذا تريد أن <em>تدير اليوم؟</em></h2>
-        <p>اختر نوع نشاطك، ونوضح لك على واتساب أي برنامج يناسبه وما يغطيه بالتفصيل.</p>
-      </div>
-      <div class="picks"><a class="pick reveal" href="https://wa.me/201062885373?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%86%D8%B3%D8%AE%D8%A9%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A%20%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D9%88%D8%A8%D9%8A%D9%84%D8%A7%D8%AA"><span class="pick-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5.5h4"/><path d="M12 18.5h.01"/><path d="M14.5 9.5l3 3-3 3"/><path d="M9.5 9.5l-3 3 3 3"/></svg></span><span><b>محل موبايلات وصيانة</b><small>كاشير، استلام أجهزة، مخزون قطع غيار</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span></a><a class="pick reveal" href="https://wa.me/201062885373?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%86%D8%B3%D8%AE%D8%A9%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A%20%D9%84%D9%84%D8%A8%D9%82%D8%A7%D9%84%D8%A9%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA"><span class="pick-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.5 12h11"/><path d="M7.5 11h11l2-6H6"/></svg></span><span><b>بقالة وسوبر ماركت</b><small>كاشير بالباركود والكيلو، مخزون، حسابات</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span></a><a class="pick reveal" href="https://wa.me/201062885373?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%86%D8%B3%D8%AE%D8%A9%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A%20%D9%84%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D8%A3%D9%84%D8%A8%D8%A7%D9%86"><span class="pick-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v3a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/><path d="M9 3v3h6V3"/><path d="M9 13h6"/></svg></span><span><b>محل ألبان</b><small>فواتير، تواريخ صلاحية، كشف حساب للمندوب</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span></a><a class="pick reveal" href="https://wa.me/201062885373?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9"><span class="pick-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c8 1 14-4 15-13-8-1-14 3-15 8"/><path d="M4 20c2-5 5-8 9-10"/></svg></span><span><b>مستلزمات زراعية</b><small>فواتير بيع وشراء، خزينة، مديونيات</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span></a><a class="pick reveal" href="https://wa.me/201062885373?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D9%86%D8%B4%D8%A7%D8%B7%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%85%D8%AE%D8%B5%D9%88%D8%B5%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%D9%85"><span class="pick-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18 16l.9 2.1 2.1.9-2.1.9L18 22l-.9-2.1-2.1-.9 2.1-.9z"/></svg></span><span><b>نشاط آخر</b><small>نبني لك نظامًا مخصّصًا لأعمالك</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span></a></div>
     </div>
   </section>
 
@@ -475,6 +497,30 @@
     setTimeout(function(){ items.forEach(function(el){el.classList.add('in');}); },1800);
   }
 })();
+
+  /* builder picker */
+  var B={"mob":{"t":"القاضي لإدارة محل الموبيلات","d":"سجل واحد لكل جهاز يدخل المحل: العطل، القطع، التكلفة، وحالة الإصلاح، مع الكاشير والمخزون والحسابات في نفس البرنامج.","f":["استلام جهاز وفتح أمر صيانة","مخزون قطع غيار","كاشير وفواتير","حسابات وتقفيل يوم"],"p":"ويندوز · أندرويد · آيفون","m":"عايز نسخة تجريبية من القاضي لإدارة محل الموبيلات","s":false},"baq":{"t":"القاضي للبقالة والسوبر ماركت","d":"كاشير بالباركود وبالكيلو، والمخزون يُخصم تلقائيًا مع كل عملية بيع، وربح كل صنف يظهر في نهاية اليوم.","f":["كاشير بالباركود والكيلو","خصم المخزون تلقائيًا","نواقص وموردين","ربح كل صنف وتقفيل يوم"],"p":"ويندوز · أندرويد · آيفون","m":"عايز نسخة تجريبية من القاضي للبقالة والسوبر ماركت","s":false},"hal":{"t":"القاضي لمحل الألبان","d":"مصمّم لمحل الألبان: بيع بالكيلو والقطعة، متابعة المخزون وتواريخ الصلاحية، وكشف حساب لكل عميل ومندوب.","f":["بيع بالكيلو والقطعة","متابعة تواريخ الصلاحية","كشف حساب لعميل ومندوب","فواتير وتقفيل يوم"],"p":"ويندوز · أندرويد · آيفون","m":"عايز نسخة تجريبية من القاضي لمحل الألبان","s":false},"zra":{"t":"الثقافة الزراعية","d":"نظام حسابات ومخازن لشركة مستلزمات زراعية: فواتير البيع والشراء، حركة الخزينة، وكشف حساب لكل عميل ومورد.","f":["فواتير بيع وشراء","حركة الخزينة","مخازن وأصناف","كشف حساب لعميل ومورد"],"p":"ويندوز · أندرويد","m":"عايز أعرف أكتر عن برنامج الثقافة الزراعية","s":false},"cus":{"t":"نظام مخصّص لنشاطك","d":"بعض الأنشطة لا يناسبها برنامج جاهز. نحلّل طريقة عملك، ونبني لك نظامًا مخصّصًا لأعمالك، وتجرّبه على شغلك الحقيقي قبل أي التزام.","f":["تحليل طريقة شغلك","نسخة تجريبية على بياناتك","تثبيت وتدريب","متابعة بعد التثبيت"],"p":"ويندوز · أندرويد · ويب","m":"عندي نشاط محتاج برنامج مخصّص وعايز أتكلم معاكم","s":false},"show":{"t":"عايز أشوف البرامج الأول","d":"أربعة برامج جاهزة للتثبيت: محلات موبايلات، بقالة وسوبر ماركت، محل ألبان، ومستلزمات زراعية. تقدر تشوف تفاصيل كل واحد وإيه اللي بيغطيه.","f":["تفاصيل كل برنامج","إيه اللي بيغطيه","المنصات المدعومة","اطلب نسخة تجريبية"],"p":"ويندوز · أندرويد · آيفون","m":"عايز أعرف أكتر عن برامج القاضي","s":true}}, WA='https://wa.me/201062885373?text=';
+  if(document.querySelector('.builder-tabs')){
+    var bpT=document.querySelector('.bp-title'), bpD=document.querySelector('.bp-desc'),
+        bpF=document.querySelector('.bp-features'), bpP=document.querySelector('.bp-plat'),
+        bpCta=document.getElementById('bpCta'), bpAlt=document.getElementById('bpAlt');
+    var bTabs=[].slice.call(document.querySelectorAll('.builder-tabs button'));
+    var CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>';
+    function bRender(key,tab){
+      var o=B[key]; if(!o) return;
+      bpT.textContent=o.t; bpD.textContent=o.d; bpP.textContent=o.p;
+      bpF.innerHTML=o.f.map(function(x){return '<li>'+CHECK+x+'</li>';}).join('');
+      var link=WA+encodeURIComponent(o.m);
+      if(o.s){ bpCta.href='#programs'; bpCta.removeAttribute('target');
+        bpCta.textContent='افتح قسم البرامج'; bpAlt.href=link; bpAlt.textContent='أو كلّمنا على واتساب'; }
+      else { bpCta.href=link; bpCta.target='_blank'; bpCta.rel='noopener';
+        bpCta.textContent='اطلب نسخة على واتساب'; bpAlt.href='#programs'; bpAlt.textContent='شوف باقي البرامج'; }
+      bTabs.forEach(function(b){ b.setAttribute('aria-selected', b===tab?'true':'false'); b.tabIndex = b===tab?0:-1; });
+    }
+    bTabs.forEach(function(b){
+      b.addEventListener('click',function(){ bRender(b.getAttribute('data-key'),b); });
+    });
+  }
 </script>
 <script>
 (function(){
