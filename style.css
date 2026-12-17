@@ -474,6 +474,10 @@ button{font-family:inherit}
 @media (max-width:640px){
   .builder-tabs{justify-content:flex-start;gap:8px}
   .builder-tabs button{font-size:12.5px;padding:9px 12px}
+}
+@media (max-width:380px){
+  .builder-tabs{gap:7px}
+  .builder-tabs button{font-size:12px;padding:8px 10px;gap:6px}
   .builder-panel{padding:20px}
   .bp-actions .btn{width:100%}
 }
